@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "chromium_third_party_grpc",                   # 上游开源软件名全称
+        "License": "purpose","c-ares license"         # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE",    # 许可证所在文件路径
+        "Version Number": "754913545189b819829284b79ac5a4d31fddbdcc",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/grpc/grpc.git@754913545189b819829284b79ac5a4d31fddbdcc",   # 上游软件包发布地址
+        "Description": "第三方软件grpc"           # 开源软件功能描述
+    }
+]
