@@ -1,18 +1,20 @@
 [
     {
-        "Name": "grpc",                   # 上游开源软件名全称
-        "License": "purpose"        # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",    # 许可证所在文件路径
+        "Name": "grpc",
+        "License": "ImageMagick",
+        "License File": "LICENSE",
         "Version Number": "754913545189b819829284b79ac5a4d31fddbdcc",
-        "Upstream URL": "https://chromium.googlesource.com/external/github.com/grpc/grpc.git@754913545189b819829284b79ac5a4d31fddbdcc",   # 上游软件包发布地址
-        "Description": "第三方软件grpc"           # 开源软件功能描述
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/grpc/grpc.git@754913545189b819829284b79ac5a4d31fddbdcc",
+        "Description": "第三方软件grpc"
     }，
     {
-        "Name": "grpc",                  # 上游开源软件名全称
-        "License": "c-ares license"         # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",    # 许可证所在文件路径
+        "Name": "grpc",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
         "Version Number": "754913545189b819829284b79ac5a4d31fddbdcc",
-        "Upstream URL": "https://chromium.googlesource.com/external/github.com/grpc/grpc.git@754913545189b819829284b79ac5a4d31fddbdcc",   # 上游软件包发布地址
-        "Description": "第三方软件grpc"           # 开源软件功能描述
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/grpc/grpc.git@754913545189b819829284b79ac5a4d31fddbdcc",
+        "Description": "第三方软件grpc"
     }
 ]
