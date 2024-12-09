@@ -85,7 +85,6 @@ used to filter file path.
                 <filteritem type="filepath" name="README.OpenSource" desc="Filter readme.opensource files" />
             </filefilter>
             <filefilter name="binaryFileTypePolicyFilter" desc="Check to see if it is a binary file">
-                <filteritem type="filepath" name="README.OpenSource" desc="chromium原生二进制文件,不会使用" />
                 <filteritem type="filename" name="*.pem"  desc="chromium原生二进制文件,不会使用" />
                 <filteritem type="filename" name="*.png" desc="chromium原生二进制文件,不会使用" />
                 <filteritem type="filename" name="*.pem" desc="chromium原生二进制文件,不会使用" />
