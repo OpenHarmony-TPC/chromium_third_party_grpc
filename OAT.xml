@@ -76,7 +76,6 @@ used to filter file path.
                 <filteritem type="filename" name="*.meta" desc="chromium原生文件无license" />
                 <filteritem type="filename" name="*.csproj" desc="chromium原生文件无license" />
                 <filteritem type="filename" name="*.rst" desc="chromium原生文件无license" />
-                <filteritem type="filepath" name="README.OpenSource" desc="chromium原生文件无license" />
                 <filteritem type="filename" name="*.clang-tidy" desc="chromium原生文件无license" />
                 <filteritem type="filepath" name="third_party/.*Dockerfile" desc="chromium原生文件无license" />
                 <filteritem type="filepath" name="third_party/.*BUILD" desc="chromium原生文件无license" />
