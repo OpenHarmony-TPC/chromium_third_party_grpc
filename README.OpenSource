@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "grpc",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "822dab21d9995c5cf942476b35ca12a1aa9d2737",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/grpc/grpc.git@822dab21d9995c5cf942476b35ca12a1aa9d2737",
+        "Description": "第三方软件grpc"
+    }
+]
